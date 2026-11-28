@@ -1,2 +1,8 @@
 .venv/
+.uv-cache/
 raw_data/
+.env
+.env.*
+!.env.example
+benchmark_results/
+etl_errors.csv
