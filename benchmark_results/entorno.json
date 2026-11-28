@@ -1,0 +1,16 @@
+{
+  "sistema_operativo": "Windows-11-10.0.26300-SP0",
+  "procesador": "11th Gen Intel Core i5-11400H @ 2.70GHz",
+  "nucleos_logicos": 12,
+  "memoria_total_gb": 15.73,
+  "memoria_instalada_gb": 16,
+  "memoria_tipo": "DDR4",
+  "memoria_velocidad_mt_s": 3200,
+  "discos": [
+    {"unidad": "C:", "tipo": "SSD NVMe"},
+    {"unidad": "D:", "tipo": "SSD NVMe"}
+  ],
+  "archivos_indexados": 1584,
+  "repeticiones_por_escenario": 100000,
+  "nota": "Benchmark completo finalizado. La memoria total utilizable reportada por el sistema es 15.73 GB."
+}

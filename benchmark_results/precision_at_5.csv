@@ -1,0 +1,13 @@
+prueba,modelo,relevantes_en_top5,precision_at_5
+A,tfidf,5,1.0
+A,lsi,5,1.0
+B,tfidf,5,1.0
+B,lsi,5,1.0
+C,tfidf,5,1.0
+C,lsi,5,1.0
+D,tfidf,5,1.0
+D,lsi,5,1.0
+E,tfidf,5,1.0
+E,lsi,5,1.0
+Promedio,tfidf,,1.0
+Promedio,lsi,,1.0
