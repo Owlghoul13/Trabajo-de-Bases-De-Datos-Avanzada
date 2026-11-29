@@ -6,3 +6,4 @@ raw_data/
 !.env.example
 benchmark_results/
 etl_errors.csv
+airflow_home/
